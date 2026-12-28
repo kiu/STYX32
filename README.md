@@ -1,6 +1,8 @@
 # STYX32
 STYX32 - STM32 In-Circuit-Programming
 
+<img src="REV_A/STYX32.jpg" width="800"/>
+
 <img src="REV_A/STYX32_render_top.png" width="800"/>
 
 <img src="REV_A/STYX32_render_bottom.png" width="800"/>
